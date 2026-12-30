@@ -5,6 +5,9 @@
     Date: 10/14/2026
 
     test with pio test -e native -v
+
+    to debug with gdb use pio test -e native -v --debug
+    or UI switch to env:native, set break point and run test with debug button
 */
 #include <unity.h>
 #include <string>
